@@ -1,0 +1,8 @@
+# Recordings stay private until the paper is published
+data/*
+!data/README.md
+
+models/
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
